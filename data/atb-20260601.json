@@ -1958,6 +1958,114 @@
       "short_code": "vqt2YU"
     },
     {
+      "id": "a75ce4d9-c938-4f8b-8966-e49ede1c8c75",
+      "name": "無名油飯",
+      "zip_code": "265",
+      "google_map_url": "https://maps.app.goo.gl/cr7VUGpjzBJU35vx5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "spn7K8"
+    },
+    {
+      "id": "7f4877b3-c251-4b43-b3cc-c82cdbe369af",
+      "name": "3Q專業烘焙",
+      "zip_code": "269",
+      "google_map_url": "https://maps.app.goo.gl/uiBjUNRqQh8cvTUY8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "Nrkzyp"
+    },
+    {
+      "id": "8f7bfc6e-6ff7-4335-af6f-cef7827f6e09",
+      "name": "皇佳牛排",
+      "zip_code": "260",
+      "google_map_url": "https://maps.app.goo.gl/fQgVXi4xmLCkGsRC7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "53DMZC"
+    },
+    {
+      "id": "105c242b-caff-478b-9207-a92ace08fba6",
+      "name": "角烙庭園咖啡",
+      "zip_code": "265",
+      "google_map_url": "https://maps.app.goo.gl/txPJjna2PxNNcs6M6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/10",
+      "short_code": "uRacwx"
+    },
+    {
+      "id": "14384278-2d3d-4d81-8f5a-242328359a3f",
+      "name": "麥當勞-宜蘭新月廣場餐廳",
+      "zip_code": "260",
+      "google_map_url": "https://maps.app.goo.gl/EsiA3im8vfoBJ4Xz6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "6pgQhE"
+    },
+    {
+      "id": "d56a85ac-78ee-465f-99a7-2e27c4dc18e0",
+      "name": "金得春捲",
+      "zip_code": "700",
+      "google_map_url": "https://maps.app.goo.gl/6T1Lm9FvZ2vu71jXA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/11",
+      "short_code": "VvrO7M"
+    },
+    {
+      "id": "b0bbe09b-81e8-45e6-90dd-dac5d04957fd",
+      "name": "宜蘭傳藝老爺行旅 The Place Yilan",
+      "zip_code": "26841",
+      "google_map_url": "https://maps.app.goo.gl/RFP5ai9mF1E1LB4V9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "14FP74"
+    },
+    {
+      "id": "123ddfed-777a-4579-a402-c4b405d91269",
+      "name": "百果樹紅磚屋",
+      "zip_code": "260",
+      "google_map_url": "https://maps.app.goo.gl/xWJG7zNKdzUu8UKPA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "0Frc0f"
+    },
+    {
+      "id": "d0df161a-902f-48de-b9fc-09fa4c16d58d",
+      "name": "CÔTE À CÔTE",
+      "zip_code": "261",
+      "google_map_url": "https://maps.app.goo.gl/8zXgNU7dsLxAD3MR6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "AoGRwv"
+    },
+    {
+      "id": "cb22df43-b208-4be1-ae7e-88e0642d96df",
+      "name": "頭城北宜石牌香腸",
+      "zip_code": "261",
+      "google_map_url": "https://maps.app.goo.gl/NmuEhuyXAP6Dw9Ur9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "69paQI"
+    },
+    {
+      "id": "aa52e1ae-8cf1-47b0-a75d-dcfe3f6d0fbc",
+      "name": "瓦城泰國料理 - 三重店",
+      "zip_code": "241",
+      "google_map_url": "https://maps.app.goo.gl/Et4rZXpzrK3jpPBc7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "3mZKD8"
+    },
+    {
+      "id": "5ae081b0-fcaf-45bf-8440-11c157d218e4",
+      "name": "御鼎極品豬腳 - 三重店",
+      "zip_code": "241",
+      "google_map_url": "https://maps.app.goo.gl/prVKN2a8qmutnY719",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "XGrPyd"
+    },
+    {
       "id": "075b70c9-3609-4986-b759-26b999a7d142",
       "name": "在地居麵食館",
       "zip_code": "106",
