@@ -2073,6 +2073,132 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2016",
       "short_code": "PYm48X"
+    },
+    {
+      "id": "0acfedbf-5b41-4494-8503-36ae2d1e722a",
+      "name": "湯家大肉圓",
+      "zip_code": "360",
+      "google_map_url": "https://maps.app.goo.gl/rhCiXeNQvstbHxsv7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "AICNgt"
+    },
+    {
+      "id": "2f2e79db-24c6-4835-a109-aae1b3baa0f2",
+      "name": "梅江韓國銅盤烤肉 公館店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/44GVoYCTKgkaNrQH6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/10",
+      "short_code": "L056as"
+    },
+    {
+      "id": "35f61fbe-7243-4e03-b656-57255c10e7d7",
+      "name": "薰衣草森林新竹尖石店",
+      "zip_code": "313",
+      "google_map_url": "https://maps.app.goo.gl/C6fFd9rGz63xXoks5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/9",
+      "short_code": "A63eRV"
+    },
+    {
+      "id": "8ce17720-73fc-472e-bb16-d6c6c89f983d",
+      "name": "錦水溫泉飯店",
+      "zip_code": "365",
+      "google_map_url": "https://maps.app.goo.gl/6o4ydNU6vJxH64cW7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "OhWOvD"
+    },
+    {
+      "id": "d713b042-b37d-4eef-af4f-db58d54d9536",
+      "name": "卡卡松法式餐廳 Carcassonne French Restaurant",
+      "zip_code": "366",
+      "google_map_url": "https://maps.app.goo.gl/czYWyppLZxw8rSLt7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "RkfJ4s"
+    },
+    {
+      "id": "63436297-b8eb-4ff0-8713-7c320209f320",
+      "name": "千葉火鍋-苗栗尊爵館",
+      "zip_code": "360",
+      "google_map_url": "https://maps.app.goo.gl/hxgdKDizcXo5yyYj6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/6",
+      "short_code": "yMOUMX"
+    },
+    {
+      "id": "655e33f0-db72-4432-a154-3c324b0ab182",
+      "name": "Mia C'bon 台北安和店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/BsYUKrMUKTnbtFwh6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/11",
+      "short_code": "89cXAk"
+    },
+    {
+      "id": "6c50479c-e697-4ad1-ba81-d38d60bb4345",
+      "name": "江浙祥鈺樓餐廳",
+      "zip_code": "802",
+      "google_map_url": "https://maps.app.goo.gl/xbMpA1vPtPQGfcLs7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/5",
+      "short_code": "iPgKW7"
+    },
+    {
+      "id": "7166fe78-35f7-4fb5-b651-cc41ab61edf8",
+      "name": "春水堂 光南店",
+      "zip_code": "105",
+      "google_map_url": "https://maps.app.goo.gl/SHw2oiULmHcfbDm29",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "z384rD"
+    },
+    {
+      "id": "27299ad4-48b6-45dc-8925-639de7c382e7",
+      "name": "松阪屋精緻涮涮鍋",
+      "zip_code": "236",
+      "google_map_url": "https://maps.app.goo.gl/Pxz2nf7condkCMMX8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/11",
+      "short_code": "GIYowH"
+    },
+    {
+      "id": "893a7291-6e73-4af1-86a8-91b385a8110d",
+      "name": "瑩珍園小館",
+      "zip_code": "300",
+      "google_map_url": "https://maps.app.goo.gl/CKCnidwcaZdEh3hz8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "sM1zNI"
+    },
+    {
+      "id": "9399ef59-b49e-4fb9-86d9-a25c05e1e890",
+      "name": "EASY SHOP苗栗府前店",
+      "zip_code": "360",
+      "google_map_url": "https://maps.app.goo.gl/CXYUz7bnSN1vyMfq5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "3p9YQY"
+    },
+    {
+      "id": "442c98a2-dd76-4318-bbb2-4c01422c7fe7",
+      "name": "艾蜜奇義大利坊",
+      "zip_code": "360",
+      "google_map_url": "https://maps.app.goo.gl/uDuNHesMk2TbK7Qb7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "Vl4OpL"
+    },
+    {
+      "id": "aba8aa12-cd76-4d38-8b62-71a3e5e1083f",
+      "name": "紙箱王創意園區｜博館店",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/GmVgi2KucHx2MnPBA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/12",
+      "short_code": "bwl4Ra"
     }
   ]
 }
