@@ -2199,6 +2199,96 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2026/12",
       "short_code": "bwl4Ra"
+    },
+    {
+      "id": "eabbb79e-61ca-4bb8-b85f-b69f8a3665e9",
+      "name": "金石堂書店 嘉義店",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/JJmyDjgV8TS2Ln7f9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "levi8c"
+    },
+    {
+      "id": "df7cf221-770f-42cb-a5d5-43d189a27754",
+      "name": "金石堂書店 耐斯店",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/8qCuSeGxSKPLCFJ5A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/8",
+      "short_code": "ntUXhq"
+    },
+    {
+      "id": "0718bc4c-6f6f-426e-bcd7-65c6ab82f3de",
+      "name": "朴子傳統肉燥飯",
+      "zip_code": "613",
+      "google_map_url": "https://maps.app.goo.gl/799LBZZSp8BEQFUE9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/7",
+      "short_code": "AeZnGw"
+    },
+    {
+      "id": "5ea0c784-cc0f-4fe0-8769-c999dcc03d68",
+      "name": "聖善園素食餐廳",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/JcPLR1j7q1cHkRdT9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "OpXL0k"
+    },
+    {
+      "id": "e4d8f505-5d31-4d45-9d60-1e0484896c0e",
+      "name": "諸羅記",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/pKWBfxvs8EXRTA4t6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/12",
+      "short_code": "CHvs6U"
+    },
+    {
+      "id": "2c7d1852-974a-4a08-84de-d047eeef8be9",
+      "name": "和興皮鞋",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/yx9SxEYEKxyXfP3d6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/5",
+      "short_code": "jU0bSh"
+    },
+    {
+      "id": "193adf1d-b747-46e5-aafa-169b42c2cde2",
+      "name": "兩餐 嘉義店",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/tdfieVohFt3cDTaRA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "mSn37o"
+    },
+    {
+      "id": "bb71188c-2f52-4544-b5b6-f76b8be90017",
+      "name": "萬家福量販-北門店",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/KMFpYCiZ2mtNXxob9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "uzzTQk"
+    },
+    {
+      "id": "d8a14bb2-d001-4708-a1e9-244749c38e75",
+      "name": "疲老闆",
+      "zip_code": "600",
+      "google_map_url": "https://maps.app.goo.gl/dufquiQxC9xFPy89A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "DxPzSn"
+    },
+    {
+      "id": "b5532f8b-c652-48f9-addd-c28a649b7c89",
+      "name": "一覺吐司Ichisatori Bakery-台中豐原店",
+      "zip_code": "420",
+      "google_map_url": "https://maps.app.goo.gl/G6VvKBBdDzkevdCf7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "rwhG1W"
     }
   ]
 }
