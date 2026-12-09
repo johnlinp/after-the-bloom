@@ -2451,6 +2451,60 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2019",
       "short_code": "CF5sHk"
+    },
+    {
+      "id": "198ceced-cd5c-4888-872b-cbfab79e59b7",
+      "name": "桂都國際美食館",
+      "zip_code": "500",
+      "google_map_url": "https://maps.app.goo.gl/YtUABPZtRroecvRXA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "UtbWMY"
+    },
+    {
+      "id": "5684e07c-a47d-4d90-80bb-175c2aa0dd7a",
+      "name": "7-ELEVEN 阿里山門市",
+      "zip_code": "605",
+      "google_map_url": "https://maps.app.goo.gl/jPyxLfvYAf5MyaUj7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/4",
+      "short_code": "TybEhu"
+    },
+    {
+      "id": "175908f3-069e-4083-a15c-b65efaf0da90",
+      "name": "Le Gout",
+      "zip_code": "114",
+      "google_map_url": "https://maps.app.goo.gl/qRm6Tu1eKANoyyi5A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/9",
+      "short_code": "tQ0cB1"
+    },
+    {
+      "id": "7496c021-40d9-4c07-841c-797cb59ffb6d",
+      "name": "李海魯肉飯(柳川店)",
+      "zip_code": "403",
+      "google_map_url": "https://maps.app.goo.gl/RTKnNvo49seC5dv48",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "0oEnex"
+    },
+    {
+      "id": "da6c9614-fc28-475e-9fc0-c1ec592796e8",
+      "name": "私犇 鐵板燒",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/DRGDa9HB6AeB9DTR9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "9OuUIo"
+    },
+    {
+      "id": "08f9ccda-63af-48bd-a5ab-62e19e2384e8",
+      "name": "苦茶之家",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/oFxTFwhmNs1yQfAx8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "V1Ghhv"
     }
   ]
 }
