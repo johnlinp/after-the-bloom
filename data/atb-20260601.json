@@ -2505,6 +2505,105 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2025",
       "short_code": "V1Ghhv"
+    },
+    {
+      "id": "bace8056-9219-4b34-9327-e361354d6da2",
+      "name": "海盜村",
+      "zip_code": "557",
+      "google_map_url": "https://maps.app.goo.gl/Eev73u2d1xNPst9c7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/10",
+      "short_code": "u1IKtr"
+    },
+    {
+      "id": "c2677929-6492-4a3f-9899-7e95c632d752",
+      "name": "紙箱王 清境店",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/cfiAKev2nfo7LvQg7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/11",
+      "short_code": "qMvqli"
+    },
+    {
+      "id": "fe3f68b2-566e-4b5d-a0e2-a49e5e66f91e",
+      "name": "孔雀園",
+      "zip_code": "555",
+      "google_map_url": "https://maps.app.goo.gl/MnD2GLWzjmdmppVw6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2016",
+      "short_code": "0Q8ogZ"
+    },
+    {
+      "id": "b29afb4b-a976-4e7b-b884-2350c0797f5e",
+      "name": "廬山警光山莊",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/8fKPKqWYZozuzCbm7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021/1",
+      "short_code": "Dm57H5"
+    },
+    {
+      "id": "a08294a7-95da-422a-82fc-f9804045dacb",
+      "name": "星巴克(清境門市)",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/EeDL7M83xQp8JTyCA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/7",
+      "short_code": "al7crR"
+    },
+    {
+      "id": "3f8dbec3-7f03-43b4-811b-44cabe00c181",
+      "name": "好樂迪KTV草屯店",
+      "zip_code": "542",
+      "google_map_url": "https://maps.app.goo.gl/qieAv7wgdtzNGBtF8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "p42gcJ"
+    },
+    {
+      "id": "529f61f8-7878-48e6-b166-50c40d8b7e2c",
+      "name": "麥當勞-草屯中正餐廳",
+      "zip_code": "542",
+      "google_map_url": "https://maps.app.goo.gl/aBHJPFNKmko5BGRv8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "lGkXp1"
+    },
+    {
+      "id": "70f4d049-a66f-4557-9b8d-545ae17daeba",
+      "name": "UNIQLO 家樂福南投店",
+      "zip_code": "540",
+      "google_map_url": "https://maps.app.goo.gl/1s9Vo5iJHo8RorHN9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/2",
+      "short_code": "cIri8X"
+    },
+    {
+      "id": "c9381625-b406-4104-a776-06e983f0a9a3",
+      "name": "蜜月館大飯店",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/w4a1s7aXCUKPUK7r8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/3",
+      "short_code": "70MN2B"
+    },
+    {
+      "id": "ff39bbb7-ec14-43fb-b4c8-bb44a54612cb",
+      "name": "閤家溫泉會館",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/AmamaxYSL5CGk1ag6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "OVBRnn"
+    },
+    {
+      "id": "33bc9588-850c-46a5-9f85-44af9f638b51",
+      "name": "櫻宿溫泉會館",
+      "zip_code": "546",
+      "google_map_url": "https://maps.app.goo.gl/k7ZcQejC81DY7pDYA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023/8",
+      "short_code": "ugRuGD"
     }
   ]
 }
