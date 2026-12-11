@@ -2604,6 +2604,141 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2023/8",
       "short_code": "ugRuGD"
+    },
+    {
+      "id": "a18a8c70-e4a6-408b-8efc-39346b0572af",
+      "name": "21國際渡假村",
+      "zip_code": "955",
+      "google_map_url": "https://maps.app.goo.gl/kwZjcpmSfFuNoJw96",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "HGIABT"
+    },
+    {
+      "id": "62021f8c-51e3-46ee-b0ac-30d02405fe5b",
+      "name": "一家餐廳",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/RReVfxQYEok7jBHx5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "jGliWV"
+    },
+    {
+      "id": "5d941c55-0a27-4311-9218-d4a8ab41a3b0",
+      "name": "許家村滷味",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/aFTzMzZzyvSBcRbt6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "lEnNsF"
+    },
+    {
+      "id": "c6d00158-3544-4da3-862f-f86ea4517524",
+      "name": "烤大爺",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/yjxLFGmF3uoXJ3HQ8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "Dx44nB"
+    },
+    {
+      "id": "1fab3eef-a6f9-4228-a9e1-d58bb24b2d47",
+      "name": "RESTRICT 瑞斯特選貨店 台東門市",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/KbfjnngK6woXCkhC8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "NRXqP9"
+    },
+    {
+      "id": "bd53c97f-97ae-40d5-8a8e-00f0fb642bcc",
+      "name": "燒肉眾精緻炭火燒肉 台東新生店",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/jygNNPM21LmZK7FD8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "JzozUC"
+    },
+    {
+      "id": "e738373f-d6cd-4213-ae98-6416e96a5a0a",
+      "name": "三姊妹米苔目",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/mxWdBmgNMYnuZc8F7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "H7af4J"
+    },
+    {
+      "id": "5cfff8cb-288a-437d-aff8-76cb1647907e",
+      "name": "Sinasera 24 法式餐廳",
+      "zip_code": "962",
+      "google_map_url": "https://maps.app.goo.gl/Z2CBdewkwvaPPYe5A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/1",
+      "short_code": "RlTiX3"
+    },
+    {
+      "id": "113973e4-9766-42b9-8a78-bb4f805d2ddd",
+      "name": "穗科手打烏龍麵 復北店",
+      "zip_code": "105",
+      "google_map_url": "https://maps.app.goo.gl/iW2cCnUbBfe5updS8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "bu4RCx"
+    },
+    {
+      "id": "26bbda86-38f7-4a1e-aba6-a93d88529a75",
+      "name": "穗科手打烏龍麵 台東店",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/66xu9rQKbdAfgkdd7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "V00RIz"
+    },
+    {
+      "id": "c638b15f-2fed-45c9-915c-bdb3056b18c8",
+      "name": "品田牧場 台東秀泰店",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/psiWW8j2CDpWii4Y7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "DPmvAr"
+    },
+    {
+      "id": "6c62e7db-18a6-4259-9805-3ce87edddf3a",
+      "name": "影嚐imageat",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/kwYozs7KPFWnW2nQA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "WHkCII"
+    },
+    {
+      "id": "da811336-56dd-447a-a91b-bb4ace1431ae",
+      "name": "強強廚房",
+      "zip_code": "950",
+      "google_map_url": "https://maps.app.goo.gl/u75U9fBQL6CRkzcX7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/11",
+      "short_code": "oQ9XoC"
+    },
+    {
+      "id": "160d9004-a1e4-4765-8d43-ee1795b1839b",
+      "name": "Sky burgers",
+      "zip_code": "961",
+      "google_map_url": "https://maps.app.goo.gl/WW6WFx8RtjUXBXgX7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "5Wn8SZ"
+    },
+    {
+      "id": "eb3af916-814b-451c-8f5f-caecddc6e73c",
+      "name": "宏宜大飯店",
+      "zip_code": "954",
+      "google_map_url": "https://maps.app.goo.gl/deoepxbbsQyDCNMs5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "b7f5vX"
     }
   ]
 }
