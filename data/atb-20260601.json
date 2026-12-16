@@ -2739,6 +2739,159 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2023",
       "short_code": "b7f5vX"
+    },
+    {
+      "id": "1f5303b3-c8f2-47f8-bfd4-53969ffef2f6",
+      "name": "尤協豐豆干店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/McpsXn2t3qcpuzYH9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "qKy16F"
+    },
+    {
+      "id": "d0f9ca0e-95ea-45de-8222-006b3807c734",
+      "name": "阿忠牛肉麵",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/FtNtXhgKLpkYucHw7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/9",
+      "short_code": "YKbqMr"
+    },
+    {
+      "id": "39b6cd42-52cf-436a-9c7d-c6bf062340c0",
+      "name": "韓記老虎麵食館 金華店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/yww1sYbDuWPMkqmb7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/4",
+      "short_code": "kMZqMy"
+    },
+    {
+      "id": "12e88b1e-1f6b-4e89-9227-730f12856c30",
+      "name": "韓記老虎麵食館 微風店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/xTi1XHHUn6hjcu1e8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "8BRKsV"
+    },
+    {
+      "id": "d8f2f270-e11e-46bd-8944-91c2f90e3e8b",
+      "name": "TIGERROAR 韓虎嘯- 微風北車門市",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/mZj2iackDMQMjxfF6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "2m0cbj"
+    },
+    {
+      "id": "05f6274d-d799-4b19-aa80-3a51f18e98e0",
+      "name": "虎記餃子重南店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/9EWQeYq1sXhNXtQZA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/10",
+      "short_code": "8e60xP"
+    },
+    {
+      "id": "55d0ede6-aa1d-4952-9cf6-130b48fc5ac8",
+      "name": "虎記餃子世貿店",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/8h51WMhoSctsomQK8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/12",
+      "short_code": "DcVEL9"
+    },
+    {
+      "id": "e156acf6-6104-40c0-bbde-4ea3624961e2",
+      "name": "虎記餃子敦北店",
+      "zip_code": "105",
+      "google_map_url": "https://maps.app.goo.gl/11tji431pTNHNiQu5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "GgnxO3"
+    },
+    {
+      "id": "377f8f7a-b166-4d16-9295-7226205f7bc4",
+      "name": "非常棧婚禮會館",
+      "zip_code": "408",
+      "google_map_url": "https://maps.app.goo.gl/VhBdmj3dfRdUwPBd8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/6",
+      "short_code": "m2DZXF"
+    },
+    {
+      "id": "bd6e1a65-abba-42ce-8be2-04c479cc2149",
+      "name": "晶華亭宴會廳",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/sfg2ZSjvmkTuDw3u5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "DmCvSe"
+    },
+    {
+      "id": "fc642d71-0c00-4894-81df-a834865663fb",
+      "name": "品花苑自助式餐廳 Giardino",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/X6PovxsWu1qAdXXR9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "Yo1zsL"
+    },
+    {
+      "id": "e8d9ba66-baf2-4de3-a5ff-b924576edc32",
+      "name": "美麗新淡海影城",
+      "zip_code": "251",
+      "google_map_url": "https://maps.app.goo.gl/grARswufLtFMNFAw9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/12",
+      "short_code": "HyfxDg"
+    },
+    {
+      "id": "e89f3ca8-1fe9-477d-a21c-211a0d55e57b",
+      "name": "錢都日式涮涮鍋 新莊中港店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/Q86Cwr8njic5JfhS7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "29CHPY"
+    },
+    {
+      "id": "17566091-6c1e-4099-9c07-17d85a02585e",
+      "name": "沐越 Mu Viet越式料理 桃園台茂店",
+      "zip_code": "338",
+      "google_map_url": "https://maps.app.goo.gl/igaU9cANe8y3LUc77",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021/8",
+      "short_code": "d8GnDC"
+    },
+    {
+      "id": "c6efa19c-9fd3-4627-adca-3d60975373c9",
+      "name": "沐越 Mu Viet 越式料理 台北羅斯福店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/TFZKNWHYBybjAWBF8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "D5klDR"
+    },
+    {
+      "id": "aec1ff00-17f0-4225-926b-be97c0656a12",
+      "name": "沐越Mu Viet 越式料理 台北中山北店",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/xPjptpVJf1MKzi1W7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021/8",
+      "short_code": "XbGOnD"
+    },
+    {
+      "id": "03a5ec9d-c6cd-4447-8be8-88bab9105411",
+      "name": "小蒙牛頂級麻辣養生鍋-台中中港店",
+      "zip_code": "403",
+      "google_map_url": "https://maps.app.goo.gl/6Q7ysaKCYoHzegpt6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "ZHqIVb"
     }
   ]
 }
