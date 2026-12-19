@@ -2892,6 +2892,168 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2024",
       "short_code": "ZHqIVb"
+    },
+    {
+      "id": "ae4e64bf-ca81-4a90-86c8-d8769d8f3a03",
+      "name": "小蒙牛頂級麻辣養生鍋《烤》台中河南店",
+      "zip_code": "407",
+      "google_map_url": "https://maps.app.goo.gl/i7tRtb1NTixVLhML6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "xu5m4P"
+    },
+    {
+      "id": "ec2c9be6-daaf-469d-bb92-304ff87f0b56",
+      "name": "小蒙牛(涮)精緻鍋物-台中復興店",
+      "zip_code": "402",
+      "google_map_url": "https://maps.app.goo.gl/LeemXJ7YAtor36KC9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "mW6B3k"
+    },
+    {
+      "id": "76e1e241-7aac-46b2-ba48-ba2325dc4f72",
+      "name": "小蒙牛頂級麻辣養生鍋-桃園店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/VbiiqnFBXnMTEgjm7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "CgA8Rd"
+    },
+    {
+      "id": "f2bce67e-46b8-4edf-ad92-186c807ac256",
+      "name": "小蒙牛頂級麻辣養生鍋-汐止店",
+      "zip_code": "221",
+      "google_map_url": "https://maps.app.goo.gl/95bZaBuAgmY6dxDL7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "ILaiA1"
+    },
+    {
+      "id": "49ff9ccb-6c62-4447-bf23-309695b8239e",
+      "name": "小蒙牛頂級麻辣養生鍋-新莊店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/6WGTBHCiSY1xXwhu5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "XSvvV4"
+    },
+    {
+      "id": "a2710117-c9e3-46bc-9d67-d023a0b9f592",
+      "name": "小蒙牛頂級麻辣養生鍋-台中文心店",
+      "zip_code": "408",
+      "google_map_url": "https://maps.app.goo.gl/sCZDGXkJySCTHE579",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "AFEP8K"
+    },
+    {
+      "id": "026cc859-f21d-4b44-92b3-99cfd540ee54",
+      "name": "小蒙牛頂級麻辣養生鍋-公館店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/URodEGMePUFtnvcZA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "nrvzr3"
+    },
+    {
+      "id": "730ae288-d6b6-4d0e-b140-366c127fb7aa",
+      "name": "孔陵一隻雞",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/s87X7EvQxvXxia5k7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "8zXPZ2"
+    },
+    {
+      "id": "65777a04-4146-49c2-81c4-b1999c63895b",
+      "name": "香鷄城 新莊龍安店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/rkngvoAJKSchAqTcA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "ztnmmk"
+    },
+    {
+      "id": "caa35b03-e156-4dbe-a441-b02d5bc67dc0",
+      "name": "薄多義pasta house幸福店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/KHCPbfKSiyofZJZe6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "9nP1Pl"
+    },
+    {
+      "id": "8fef5a60-6a80-45e8-8216-fd86519d1b85",
+      "name": "朵頤牛排Doricious 京站店",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/Vu4q9b94jFue3tNG7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020/6",
+      "short_code": "5NRIKq"
+    },
+    {
+      "id": "53d8b573-9a31-4d05-a742-c62980af3c33",
+      "name": "朵頤牛排Doricious 市府店",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/ST3KH1V2pjFFHkKfA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "BTBPET"
+    },
+    {
+      "id": "75745eaa-b0b4-44af-a214-53139bba2e72",
+      "name": "石二鍋 新莊輔大店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/nvV739yezZFW9FRP9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/7",
+      "short_code": "YELauW"
+    },
+    {
+      "id": "ab007e65-f615-4653-bcaf-18162b5ccdd0",
+      "name": "石二鍋 新莊幸福店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/afhTuQuacLkJt48v7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "MKQLgB"
+    },
+    {
+      "id": "3ec583c4-c75d-4f03-a5e7-8cf53d260c61",
+      "name": "阿六切仔麵",
+      "zip_code": "247",
+      "google_map_url": "https://maps.app.goo.gl/59wozadMKxFDsPLCA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/6",
+      "short_code": "OgmDOB"
+    },
+    {
+      "id": "3bc9bedb-a4b6-4f7a-8de2-b7f7a909d385",
+      "name": "山東鹿家莊麵食館",
+      "zip_code": "105",
+      "google_map_url": "https://maps.app.goo.gl/jbzBvxktUwYv91kw8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "7wGPXa"
+    },
+    {
+      "id": "1c5f8a9b-f79c-48b8-b19f-75f0a4309423",
+      "name": "台糖水湳健康超市",
+      "zip_code": "406",
+      "google_map_url": "https://maps.app.goo.gl/G7D2ZDAo4VLke3Wz5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019/6",
+      "short_code": "NEMTjH"
+    },
+    {
+      "id": "bdac972b-d04a-4d9d-a2a3-0b016921f588",
+      "name": "田季發爺燒肉-台中逢甲店",
+      "zip_code": "407",
+      "google_map_url": "https://maps.app.goo.gl/x2NMULFQEegJARCz9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "QjgNpa"
     }
   ]
 }
