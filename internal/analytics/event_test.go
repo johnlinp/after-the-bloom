@@ -53,6 +53,11 @@ func TestDecodeEventRequest(t *testing.T) {
 			eventType: EventExternalSite,
 		},
 		{
+			name:      "Yelp link",
+			body:      `{"event_type":"external_website_click","metadata":{"spot_id":"spot-id","destination":"yelp"}}`,
+			eventType: EventExternalSite,
+		},
+		{
 			name:      "unknown event",
 			body:      `{"event_type":"unknown","metadata":{}}`,
 			wantError: true,

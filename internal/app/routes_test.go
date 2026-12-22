@@ -77,6 +77,23 @@ func TestAPIEndpoints(t *testing.T) {
 		}
 	})
 
+	t.Run("spot with Yelp link", func(t *testing.T) {
+		rec := httptest.NewRecorder()
+		req := httptest.NewRequest(http.MethodGet, "/api/v1/spots/short-code/Qb7Kp2", nil)
+		router.ServeHTTP(rec, req)
+		if rec.Code != http.StatusOK {
+			t.Fatalf("status = %d, want %d", rec.Code, http.StatusOK)
+		}
+
+		var spot SpotResponse
+		if err := json.Unmarshal(rec.Body.Bytes(), &spot); err != nil {
+			t.Fatal(err)
+		}
+		if spot.YelpURL != "https://www.yelp.com/biz/htkNbxyoDrRAFFW3Mw32tg" {
+			t.Fatalf("unexpected Yelp URL %q", spot.YelpURL)
+		}
+	})
+
 	t.Run("spots pagination", func(t *testing.T) {
 		rec := httptest.NewRecorder()
 		req := httptest.NewRequest(http.MethodGet, "/api/v1/spots?page=1&limit=10", nil)

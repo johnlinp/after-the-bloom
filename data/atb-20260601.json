@@ -3432,6 +3432,15 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2023/7",
       "short_code": "Nre1VL"
+    },
+    {
+      "id": "ecca2afc-bf06-4063-b542-31309202d4f0",
+      "name": "台灣香蕉新樂園",
+      "zip_code": "404",
+      "yelp_url": "https://www.yelp.com/biz/htkNbxyoDrRAFFW3Mw32tg",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/9",
+      "short_code": "Qb7Kp2"
     }
   ]
 }

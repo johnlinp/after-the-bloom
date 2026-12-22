@@ -630,6 +630,7 @@
 
     .spot-detail__header {
       display: flex;
+      flex-wrap: wrap;
       align-items: flex-start;
       justify-content: space-between;
       gap: 16px;
@@ -1658,36 +1659,27 @@
 
       header.appendChild(meta);
 
-      if (spot.google_map_url) {
-        const mapLink = document.createElement('a');
-        mapLink.className = 'spot-detail__pill spot-detail__map-link';
-        mapLink.href = spot.google_map_url;
-        mapLink.target = '_blank';
-        mapLink.rel = 'noopener noreferrer';
-        mapLink.textContent = '在 Google Map 打開';
-        mapLink.addEventListener('click', () => {
-          trackAnalyticsEvent('external_website_click', {
-            spot_id: spot.id,
-            destination: 'google_map'
-          });
-        });
-        header.appendChild(mapLink);
-      }
+      const externalLinks = [
+        [spot.google_map_url, 'Google Map', 'google_map'],
+        [spot.wikipedia_url, 'Wikipedia', 'wikipedia'],
+        [spot.yelp_url, 'Yelp', 'yelp']
+      ];
+      for (const [url, label, destination] of externalLinks) {
+        if (!url) continue;
 
-      if (spot.wikipedia_url) {
-        const wikipediaLink = document.createElement('a');
-        wikipediaLink.className = 'spot-detail__pill spot-detail__map-link';
-        wikipediaLink.href = spot.wikipedia_url;
-        wikipediaLink.target = '_blank';
-        wikipediaLink.rel = 'noopener noreferrer';
-        wikipediaLink.textContent = '在 Wikipedia 打開';
-        wikipediaLink.addEventListener('click', () => {
+        const link = document.createElement('a');
+        link.className = 'spot-detail__pill spot-detail__map-link';
+        link.href = url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = `在 ${label} 打開`;
+        link.addEventListener('click', () => {
           trackAnalyticsEvent('external_website_click', {
             spot_id: spot.id,
-            destination: 'wikipedia'
+            destination
           });
         });
-        header.appendChild(wikipediaLink);
+        header.appendChild(link);
       }
 
       const name = document.createElement('h1');

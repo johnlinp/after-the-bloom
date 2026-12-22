@@ -157,7 +157,7 @@ func validateMetadata(eventType string, raw json.RawMessage) (map[string]any, er
 			Destination string `json:"destination"`
 		}
 		if err := decodeMetadata(raw, &value); err != nil ||
-			!validRequiredString(value.SpotID, 64) || !oneOf(value.Destination, "google_map", "wikipedia") {
+			!validRequiredString(value.SpotID, 64) || !oneOf(value.Destination, "google_map", "wikipedia", "yelp") {
 			return nil, errInvalidMetadata
 		}
 		return map[string]any{"spot_id": value.SpotID, "destination": value.Destination}, nil
