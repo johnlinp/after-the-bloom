@@ -3441,6 +3441,69 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2024/9",
       "short_code": "Qb7Kp2"
+    },
+    {
+      "id": "7977ba77-1d4d-4f08-a538-e481e09be60a",
+      "name": "喫茶小舖-一中育才北店",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/v1HRhHTuqdAmzB3p6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "M1230z"
+    },
+    {
+      "id": "076c84d1-abb8-42f5-b75f-b49db0fe230b",
+      "name": "思慕昔(台中旗艦店)",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/HPP57QafrdWkqoRg9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "4ang8B"
+    },
+    {
+      "id": "bb8fd0b1-de5b-4f12-a989-b097314768b1",
+      "name": "ISM主義甜時",
+      "zip_code": "111",
+      "google_map_url": "https://maps.app.goo.gl/DGJawwcSt1JJkcjM6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/1",
+      "short_code": "wuqa7s"
+    },
+    {
+      "id": "b58683d9-a8d1-4770-b805-69c56ba77a32",
+      "name": "牛胖の手作 鹽可頌 台中一中店 專注經營麵包點心甜點",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/c1p84sYeDjkbJ1QR8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "rncAmN"
+    },
+    {
+      "id": "c8da1f1e-c35f-4bf5-92b0-97d2e3fa234c",
+      "name": "樂丘廚房 一中店",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/tL7wyELcDq8KRD668",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "zow5XN"
+    },
+    {
+      "id": "2dcd4e8f-eec6-4d84-8b12-c268f7960609",
+      "name": "Circle Pasta 小圈子義大利麵",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/uk4W2JtC17eBb6gJA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "Iga4Qj"
+    },
+    {
+      "id": "757b3303-f2c1-4b1f-90df-9bbb8cdc0d8c",
+      "name": "阿水獅豬腳大王",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/nsUBsPMWjDMMxgG98",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "EyPui8"
     }
   ]
 }
