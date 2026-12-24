@@ -3504,6 +3504,420 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2022",
       "short_code": "EyPui8"
+    },
+    {
+      "id": "8d4384c0-0431-4045-a61f-cb054edd0a8b",
+      "name": "台中牛排館元太祖蒙古烤肉",
+      "zip_code": "407",
+      "yelp_url": "https://www.yelp.com/biz/FNkci51s4YjSa9NIScardw",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "ujNih9"
+    },
+    {
+      "id": "b255a2ec-9a99-4f8a-97cb-565c0d0d2786",
+      "name": "阿珍米干",
+      "zip_code": "320",
+      "google_map_url": "https://maps.app.goo.gl/mL3ZAkfjW4KsUVTx6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/8",
+      "short_code": "d3OrsR"
+    },
+    {
+      "id": "530f21d8-ec2f-4ef4-8e2e-3379fe465c63",
+      "name": "峰記豬腳",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/h4F6azsGcqoBJCfr9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/8",
+      "short_code": "YnlngQ"
+    },
+    {
+      "id": "058fcf51-4a5e-4472-b60f-81b9df5867e4",
+      "name": "萬家福量販 桃園店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/xp6YSpByJzwKz1jT6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/3",
+      "short_code": "YfNh9S"
+    },
+    {
+      "id": "aad602c6-1289-45dd-a5c7-5094de18bd46",
+      "name": "樂家康超市 桃園中正店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/6iCF4ukmhEkD7BEG8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "xOoYK5"
+    },
+    {
+      "id": "5f4eea39-33a4-42d1-8776-dc2c114f0837",
+      "name": "桃花園飯店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/AbWsGQgy6M6Cticp6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/6",
+      "short_code": "Vbj5yE"
+    },
+    {
+      "id": "45724728-ffea-42c6-841d-d5f76a70bcb1",
+      "name": "芳珍蔬食 FJ veggie -八德義勇店",
+      "zip_code": "334",
+      "google_map_url": "https://maps.app.goo.gl/gQBao7XXzZox2Rji7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "f4VGcP"
+    },
+    {
+      "id": "b9d2c9d7-6d2e-4587-8442-4ac9538e99d2",
+      "name": "芳珍蔬食-蘆竹奉化店",
+      "zip_code": "338",
+      "google_map_url": "https://maps.app.goo.gl/x3SNgQc4kp6giVmT7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "ukE8Fu"
+    },
+    {
+      "id": "384b766d-522b-4674-bd7c-1d14fc68d2dd",
+      "name": "芳珍蔬食-樹林大雅店",
+      "zip_code": "238",
+      "google_map_url": "https://maps.app.goo.gl/kwXE3JF5LJzmcMHT7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "jEl1UW"
+    },
+    {
+      "id": "51aba1b8-5f29-4c71-9147-2873a1951106",
+      "name": "芳珍蔬食-龜山長庚店",
+      "zip_code": "333",
+      "google_map_url": "https://maps.app.goo.gl/cWB54ZkJ1A3GmniWA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/1",
+      "short_code": "KgU3xq"
+    },
+    {
+      "id": "1385f7ba-91d5-4eb8-be11-ec3ee6d559ba",
+      "name": "芳珍蔬食-中山復民店",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/r1JFC7ZiGzmDysoR6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/5",
+      "short_code": "wntFPM"
+    },
+    {
+      "id": "4989f0b9-f0c1-4a68-9ba9-35f163c786b9",
+      "name": "芳珍蔬食-中正林森南店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/QpH4NPX4JPpwUcJV9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/6",
+      "short_code": "YvgNuG"
+    },
+    {
+      "id": "bbd49576-13b4-4f23-b345-3e89d59c7697",
+      "name": "芳珍蔬食-淡水學府店",
+      "zip_code": "251",
+      "google_map_url": "https://maps.app.goo.gl/YNwK68G32qfrqekP6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "xvJJoq"
+    },
+    {
+      "id": "a253b649-3adc-4f46-8b19-5d480c925d50",
+      "name": "芳珍蔬食-新莊昌平店",
+      "zip_code": "242",
+      "google_map_url": "https://maps.app.goo.gl/NKpmYz3rDP2nCBDV7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "R3eeZt"
+    },
+    {
+      "id": "320b22c8-1c7b-42b7-8519-469367f5c143",
+      "name": "芳珍蔬食",
+      "zip_code": "241",
+      "google_map_url": "https://maps.app.goo.gl/UW3kaeJM7QQ3hKiy6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "4k3CDW"
+    },
+    {
+      "id": "51a16cab-d576-43c3-966f-f9e7c6c4cb7e",
+      "name": "芳珍蔬食-蘆洲長榮店",
+      "zip_code": "247",
+      "google_map_url": "https://maps.app.goo.gl/rSNinJUfGaoqsrNy5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/2",
+      "short_code": "NWlxip"
+    },
+    {
+      "id": "be39c9a0-7b6d-47ca-aea8-9009ffb59553",
+      "name": "芳珍蔬食-板橋國光店",
+      "zip_code": "220",
+      "google_map_url": "https://maps.app.goo.gl/nEQLb9Kmsa5nUxtD9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/2",
+      "short_code": "7x85b7"
+    },
+    {
+      "id": "65b1653a-cac2-41d2-b142-ad32790f69f5",
+      "name": "芳珍蔬食-士林天母北店",
+      "zip_code": "111",
+      "google_map_url": "https://maps.app.goo.gl/ehdKADWD3VLzVKge6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/2",
+      "short_code": "UHHXCU"
+    },
+    {
+      "id": "dc19b336-c75c-4aef-aa34-7f6abfeea4ca",
+      "name": "芳珍蔬食-淡水竹圍店",
+      "zip_code": "251",
+      "google_map_url": "https://maps.app.goo.gl/pbtttrkQQGz7RVSa7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/4",
+      "short_code": "Mqg9Yd"
+    },
+    {
+      "id": "2a275096-6734-4461-9007-60537d44f853",
+      "name": "芳珍蔬食-板橋埔墘店",
+      "zip_code": "220",
+      "google_map_url": "https://maps.app.goo.gl/2mn3ULZsGGvwCpMU9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "sb8nKo"
+    },
+    {
+      "id": "5534869f-3358-40e7-bb5b-dc34bbce06cc",
+      "name": "芳珍蔬食 士林德行東店",
+      "zip_code": "111",
+      "google_map_url": "https://maps.app.goo.gl/cc9ynR5BiTsHq3tW9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/5",
+      "short_code": "LYNhvi"
+    },
+    {
+      "id": "330c4df0-7123-4f18-bc7d-097d725e877b",
+      "name": "芳珍蔬食-新店安成店",
+      "zip_code": "231",
+      "google_map_url": "https://maps.app.goo.gl/PMZFr1bgGdFeBNYd6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "Pg2RtZ"
+    },
+    {
+      "id": "3f476fe9-4f63-48b7-bcf6-cdd42704a7f8",
+      "name": "芳珍蔬食 永和竹林店",
+      "zip_code": "234",
+      "google_map_url": "https://maps.app.goo.gl/f7CVnfKS3mVfirLYA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/3",
+      "short_code": "SDrxd0"
+    },
+    {
+      "id": "9c9ae469-3d1f-48bd-834f-551f964c1bc7",
+      "name": "芳珍蔬食-中和景新店",
+      "zip_code": "235",
+      "google_map_url": "https://maps.app.goo.gl/MkzQpiUHY5U8Nzow5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "qyLEhE"
+    },
+    {
+      "id": "33b317a0-3cbd-4ae9-a10a-b1299153a1ab",
+      "name": "芳珍蔬食-中和泰和店",
+      "zip_code": "235",
+      "google_map_url": "https://maps.app.goo.gl/Lya8suZVdAjWvtv36",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "42bPYY"
+    },
+    {
+      "id": "4c45a219-7840-4b3a-a36d-aa4b06ac5453",
+      "name": "芳珍蔬食-土城學府店",
+      "zip_code": "236",
+      "google_map_url": "https://maps.app.goo.gl/Kw7nbpiNSPv5CRfZ6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "NLKj8D"
+    },
+    {
+      "id": "11664f1c-2079-4663-aa04-42a0c4f8ecbb",
+      "name": "夾子園三重旗艦店",
+      "zip_code": "241",
+      "google_map_url": "https://maps.app.goo.gl/he322Ryv6Lip3rf19",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "lwejat"
+    },
+    {
+      "id": "0f269d5c-f2dc-499c-952f-e44a0c331ed9",
+      "name": "一間書店",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/jt3w2oLQkkrKvLF69",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/9",
+      "short_code": "oupBhP"
+    },
+    {
+      "id": "e5492aac-e495-4506-809a-f2c84e0dd95a",
+      "name": "OwlStay故事所 夾腳拖的家 花園 - OwlStay Flip Flop Hostel",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/6nLa92Q2Beis2KmaA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/9",
+      "short_code": "EB6IyM"
+    },
+    {
+      "id": "4d3282b9-f24c-4260-840a-f9fb8265563f",
+      "name": "誠品生活桃園統領店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/21NHNjaGGSBfbb7u6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/9",
+      "short_code": "GyxQWD"
+    },
+    {
+      "id": "32cabc6a-02e0-4637-be92-ea985fbca9eb",
+      "name": "小南門傳統豆花 通化店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/hGa6C5WALZRMfVgT7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "5osAjt"
+    },
+    {
+      "id": "31a1eb8b-8423-45cc-96fb-bdb1f19f3cfc",
+      "name": "向辣 麻辣鍋吃到飽 台北西門店",
+      "zip_code": "108",
+      "google_map_url": "https://maps.app.goo.gl/CAk8q7Nheykov4M27",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "qy69jP"
+    },
+    {
+      "id": "c917b420-46f9-4363-bc69-823361d833a0",
+      "name": "小和步朗",
+      "zip_code": "970",
+      "google_map_url": "https://maps.app.goo.gl/xJtrdm3g84t72dV29",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024/9",
+      "short_code": "UykN51"
+    },
+    {
+      "id": "b6c77de8-67ca-4059-a53c-c4c7dd586b39",
+      "name": "文公館La Maison de Win",
+      "zip_code": "407",
+      "google_map_url": "https://maps.app.goo.gl/qThdirM3HfeFVqWo6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/6",
+      "short_code": "lHXHWo"
+    },
+    {
+      "id": "3891032e-e2c0-4e3b-b238-cdccd2d62413",
+      "name": "案山排骨麵",
+      "zip_code": "880",
+      "google_map_url": "https://maps.app.goo.gl/R1i145VQ1LNzc2Nb7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "2Sb3ld"
+    },
+    {
+      "id": "5ca55840-9b3b-4797-a43a-9bdef980b6cb",
+      "name": "國際綜合運動會館-國強店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/qyY2KWHu3L1EFe8i9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "aqaKlL"
+    },
+    {
+      "id": "b028c886-8ec3-45a7-895f-ac57b8df2f68",
+      "name": "猿田彥珈琲 微風艾妥列店",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/KvR7FkxaMkwEZTdE6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "XJuhlb"
+    },
+    {
+      "id": "077a3a0f-b4b4-4015-9d36-77e9318500f8",
+      "name": "猿田彥珈琲 台北信義店",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/ruYproHifcDzHgwB8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022/2",
+      "short_code": "X2rDhV"
+    },
+    {
+      "id": "fd531c24-16d5-42f6-86a2-e9650b1cc2e3",
+      "name": "猿田彥珈琲 台中園道店",
+      "zip_code": "403",
+      "google_map_url": "https://maps.app.goo.gl/7YdNtM8sP9wTwLGWA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021/5",
+      "short_code": "UiTFHc"
+    },
+    {
+      "id": "c401b5b8-db96-41ef-915f-9cf1e5c6816b",
+      "name": "猿田彥珈琲 台中三井店",
+      "zip_code": "435",
+      "google_map_url": "https://maps.app.goo.gl/RVyEREKLR8pbBDje6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020/8",
+      "short_code": "cE0BFR"
+    },
+    {
+      "id": "3e282fab-34b8-470b-b880-f87fcd5d00d5",
+      "name": "鼎王麻辣鍋(光復店)",
+      "zip_code": "105",
+      "google_map_url": "https://maps.app.goo.gl/nPDuRV4sWfWDHn7G8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023/6",
+      "short_code": "FjfXhj"
+    },
+    {
+      "id": "a97d65db-8ac7-4507-91e0-103a4c94ecbc",
+      "name": "零時差時尚茶房 館前店",
+      "zip_code": "220",
+      "google_map_url": "https://maps.app.goo.gl/uHvoxNfRJfXaksSs6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/6",
+      "short_code": "QQSLPK"
+    },
+    {
+      "id": "2d459851-7cdb-4604-a88e-f297a3a309ce",
+      "name": "小福利麻辣鍋 中茂店",
+      "zip_code": "330",
+      "google_map_url": "https://maps.app.goo.gl/ceCxMakE3Ab7Ln9s9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/4",
+      "short_code": "rKuCkz"
+    },
+    {
+      "id": "cde13e3c-a366-43a0-93fa-26be6d2e2f53",
+      "name": "小福利麻辣鍋 竹北遠百店",
+      "zip_code": "302",
+      "google_map_url": "https://maps.app.goo.gl/tue5oYNjEASKzMFi6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/4",
+      "short_code": "k477Fk"
+    },
+    {
+      "id": "a51046d3-25fc-4db7-ab8f-b909881f269b",
+      "name": "小福利麻辣鍋 小碧潭店",
+      "zip_code": "231",
+      "google_map_url": "https://maps.app.goo.gl/Yh2VkaBg7Q71RyzJ7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/4",
+      "short_code": "eQ0ngQ"
+    },
+    {
+      "id": "ac606d34-6644-43c3-a3c8-822cb6dd208f",
+      "name": "阿潘廚房",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/UNWmuSzfgKByQwQo8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "UjMT5L"
     }
   ]
 }
