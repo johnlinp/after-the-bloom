@@ -6303,6 +6303,240 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2025/7",
       "short_code": "TT4mX6"
+    },
+    {
+      "id": "9e947bfb-f0b2-48ae-8919-56409c314f96",
+      "name": "麵屋武藏二天店",
+      "zip_code": "235",
+      "google_map_url": "https://maps.app.goo.gl/iBUVwR7XPZet8DiW9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "TsSSzZ"
+    },
+    {
+      "id": "833ec1d9-ccd1-41e4-818c-4bd59a2ad2dd",
+      "name": "貓咪跑跑咖啡廳",
+      "zip_code": "404",
+      "google_map_url": "https://maps.app.goo.gl/mYBBH9ZWmpvp1hfp7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "qeJjNM"
+    },
+    {
+      "id": "82736a67-47a6-4321-9be2-6d2afc797382",
+      "name": "日常貓咪咖啡",
+      "zip_code": "403",
+      "google_map_url": "https://maps.app.goo.gl/xyjnzD1PSwtp1CtZA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "QD0HUY"
+    },
+    {
+      "id": "e9e4898a-6106-4949-9092-574f4928952a",
+      "name": "誰的貓咖啡(Say Meow)",
+      "zip_code": "400",
+      "google_map_url": "https://maps.app.goo.gl/AUfmVyJUQgsWa5NW7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "d82Qx7"
+    },
+    {
+      "id": "de7ac4f7-feea-4954-b505-7a512da12884",
+      "name": "旅貓咖啡 - Travel Cat Cafe",
+      "zip_code": "406",
+      "google_map_url": "https://maps.app.goo.gl/ymtw9oa3n1QapLHB6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "C2bGy6"
+    },
+    {
+      "id": "b21ff0e1-17cb-4a90-885d-15f0d28ea840",
+      "name": "咕嚕貓咖啡旗艦館",
+      "zip_code": "403",
+      "google_map_url": "https://maps.app.goo.gl/WGGvaAm6NDSKSWaE7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "zyvto4"
+    },
+    {
+      "id": "564f3c5a-a4be-4bfa-b2a8-9abadfe66061",
+      "name": "勝力食堂",
+      "zip_code": "111",
+      "google_map_url": "https://maps.app.goo.gl/TsUARCy9Evozu7sp9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "spKYEG"
+    },
+    {
+      "id": "0380470a-47bb-42c5-b131-f52d50f37542",
+      "name": "牛肉陳",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/TePdTvGwxnCKeXxy6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "22Xm6x"
+    },
+    {
+      "id": "f27da36b-f045-4635-8206-a9e325d8ac4e",
+      "name": "八番堂",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/jUjG1X2rMRRk1d4C9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019/5",
+      "short_code": "G1bQ7K"
+    },
+    {
+      "id": "0740cc43-49a8-42a7-8057-01c60a8edbbc",
+      "name": "Beccafico Caffe",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/2KPnzK26PVKTbW686",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "gXp0nD"
+    },
+    {
+      "id": "e0210fd7-9dd6-4731-9f2b-876c87335380",
+      "name": "八角義大利麵",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/pWUrAB46imgL9kFg6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "RU6Et6"
+    },
+    {
+      "id": "b8750994-bb3e-4171-934c-8f689b77aa6b",
+      "name": "LeTAO小樽洋菓子舖 中山店",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/k5cGsMY3ZEby4feF6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019/10",
+      "short_code": "O3flLf"
+    },
+    {
+      "id": "c5bd15c3-cc34-4160-af92-0b415b0be201",
+      "name": "UZNA OMOM 杏桃鬆餅屋 (忠孝店)",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/7wcxCrNbdb9Rr7nr7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "95hsbH"
+    },
+    {
+      "id": "7bb5b510-eed4-45c5-b2c3-ecaa3bc090db",
+      "name": "UZNA OMOM 杏桃鬆餅屋 (SOGO復興店)",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/B7XM94JjxkrixAgd9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "4qFERK"
+    },
+    {
+      "id": "91fbe3cb-d05f-47cf-a3c6-56328e203fb6",
+      "name": "炒麵專家",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/oJLehFRTEi6XBtkE8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "Zilbrn"
+    },
+    {
+      "id": "3bbc08b3-89bb-4af8-9d17-94899c5e12a8",
+      "name": "歐舒丹咖啡廳",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/xrFfNQN5UYjx7cUMA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "99zDQD"
+    },
+    {
+      "id": "477deaee-19ff-4822-b2fd-161cec17d7b5",
+      "name": "尖沙咀茶餐廳",
+      "zip_code": "804",
+      "google_map_url": "https://maps.app.goo.gl/HhFeQgBt2q4m4WrK8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "z987zt"
+    },
+    {
+      "id": "2d16cf8b-2a09-42bb-8fa6-2d3f2d8fc2d5",
+      "name": "雅裴詩咖啡",
+      "zip_code": "800",
+      "google_map_url": "https://maps.app.goo.gl/3FMbZt6QepFQFJvJA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "qu1BBE"
+    },
+    {
+      "id": "4e236aca-5261-4075-a625-4f4727db212f",
+      "name": "阿朗基咖啡",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/8WrViVWEkFHmnCgp6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018/2",
+      "short_code": "1Ed9nb"
+    },
+    {
+      "id": "c2678d2a-9ad8-4135-a268-903b14f09094",
+      "name": "和茗甘味處-忠孝店",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/NS97iaZbg7N3CLhD9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "JiYCdQ"
+    },
+    {
+      "id": "e716d0da-e9ba-4643-996f-8e740c4059a4",
+      "name": "甘味處日式烤麻糬餅屋",
+      "zip_code": "103",
+      "google_map_url": "https://maps.app.goo.gl/ELr6VQ3gVM1jj8EW6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2015",
+      "short_code": "Cr771Y"
+    },
+    {
+      "id": "90626a37-b3a0-44bf-a039-9d59f43f926a",
+      "name": "老師傅雞蛋沙拉臭豆腐",
+      "zip_code": "806",
+      "google_map_url": "https://maps.app.goo.gl/kaaC4AQKVCz8x9DP8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "MjJ7bu"
+    },
+    {
+      "id": "af480c6c-a17c-4dfb-93e4-7bf524edc9db",
+      "name": "Eccola Pizza 愛客樂手工窯烤披薩",
+      "zip_code": "249",
+      "google_map_url": "https://maps.app.goo.gl/61mUQo1mqcEZGctv7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2015",
+      "short_code": "3nFukO"
+    },
+    {
+      "id": "109f8775-4cbf-425a-92bc-c857ab902cf9",
+      "name": "陽春商號",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/Wuu6Kc7pFWxPM7sD6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "mnGuUX"
+    },
+    {
+      "id": "b03e2ca8-4214-4221-b860-6152730b6791",
+      "name": "miel cafe蜜兒咖啡",
+      "zip_code": "111",
+      "google_map_url": "https://maps.app.goo.gl/NLeLTwCb47UDVrRM9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "OY4pjG"
+    },
+    {
+      "id": "6d75769d-f49e-4432-93f7-cd3eb8bad4b2",
+      "name": "仟軒茶屋",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/8fz1e5Di89e6J5DEA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "unKJ1Q"
     }
   ]
 }
