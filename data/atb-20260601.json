@@ -6537,6 +6537,177 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2017",
       "short_code": "unKJ1Q"
+    },
+    {
+      "id": "30f1b067-e8ae-420c-aae9-b1990170678e",
+      "name": "三叉早點",
+      "zip_code": "411",
+      "google_map_url": "https://maps.app.goo.gl/SRyxXDVUHktCtepU8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "NhjtJM"
+    },
+    {
+      "id": "366d76ba-c394-48c2-97f1-a93cd4b67509",
+      "name": "四季精品百貨 東海店",
+      "zip_code": "434",
+      "google_map_url": "https://maps.app.goo.gl/D5NssEShAU2QgYR9A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026/10",
+      "short_code": "x3IUyi"
+    },
+    {
+      "id": "9f11c75c-36b5-47e1-831d-41a8b4e55756",
+      "name": "四季精品百貨",
+      "zip_code": "406",
+      "google_map_url": "https://maps.app.goo.gl/Wm7CJN566sDSPXKU8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "x6rDIQ"
+    },
+    {
+      "id": "c3b8cf57-76e8-4c6a-8740-ff257182f9ec",
+      "name": "四季百貨 -彰化溪湖店",
+      "zip_code": "514",
+      "google_map_url": "https://maps.app.goo.gl/keCU2rWAz7Cnyxrd6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/10",
+      "short_code": "WBPwnk"
+    },
+    {
+      "id": "c5b4f87f-fa0a-4349-9f34-484ceb4b0c49",
+      "name": "四季精品百貨 -大甲仁愛店",
+      "zip_code": "437",
+      "google_map_url": "https://maps.app.goo.gl/scG1Qrnk9PX4RCtv9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2026",
+      "short_code": "dZwasG"
+    },
+    {
+      "id": "eb14d707-79c3-4844-97df-b6338c26a248",
+      "name": "四季百貨清水店",
+      "zip_code": "436",
+      "google_map_url": "https://maps.app.goo.gl/oiUmsjfiHxttSjd67",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2024",
+      "short_code": "dpI06Q"
+    },
+    {
+      "id": "bd6bb7ab-7740-4f14-bdea-5fffb1d8de3e",
+      "name": "四季百貨 -台中大里店",
+      "zip_code": "412",
+      "google_map_url": "https://maps.app.goo.gl/ZvDCFbcZFCnVZWbt9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "auj1Mo"
+    },
+    {
+      "id": "c61050ab-dbd6-45b1-ba99-134585feae58",
+      "name": "四季百貨 -豐原成功店",
+      "zip_code": "420",
+      "google_map_url": "https://maps.app.goo.gl/q5gbwEnim8GTdWtg6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020/1",
+      "short_code": "J2flO5"
+    },
+    {
+      "id": "cc47943b-66cb-4921-816d-e6e394665406",
+      "name": "Solar Table 於光",
+      "zip_code": "408",
+      "google_map_url": "https://maps.app.goo.gl/coBvwFmwMh6KwPgL6",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/9",
+      "short_code": "6kgmwI"
+    },
+    {
+      "id": "d291a655-f23a-4284-ae08-434d7bb7d768",
+      "name": "阿秋大肥鵝餐廳（賀緹太平店）",
+      "zip_code": "411",
+      "google_map_url": "https://maps.app.goo.gl/6p1vjMo6WczjD1no7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "MpBrnL"
+    },
+    {
+      "id": "9054c57c-6cfe-4116-a87d-9b8fcd5635b4",
+      "name": "長浜NO.1王子拉麵",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/Rw9TdCrx6stij5qFA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2014",
+      "short_code": "bUKF7G"
+    },
+    {
+      "id": "dd9cd787-20cb-4f18-a92a-1e3842b20a35",
+      "name": "朝鮮味",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/aC5WyXZS7JWinjri8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "UNFliw"
+    },
+    {
+      "id": "d1368d4e-6aed-4eb7-a4e5-2549f3a66060",
+      "name": "大阪道頓堀 波天久屋台 三創店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/gPAaTRgtGXR9Efyb9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "ACuTFW"
+    },
+    {
+      "id": "4d0cb0db-b9d7-4623-b4c7-fde18cf3532c",
+      "name": "CYCLO 洛城 忠孝門市",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/BAFFuvtRQmCtfHfs9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/12",
+      "short_code": "XlcGxF"
+    },
+    {
+      "id": "65edd248-1f20-4fdd-a818-67350f50d1f8",
+      "name": "CYCLO 洛城 仁愛門市-正宗美式牛肉河粉",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/WCtV2VeCUfjAbm3B8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "i9UdZT"
+    },
+    {
+      "id": "58d432cb-261d-41ef-a34b-bcb1892702bd",
+      "name": "CYCLO洛城牛肉粉 內湖成功店",
+      "zip_code": "114",
+      "google_map_url": "https://maps.app.goo.gl/PEbwioamfcZZLiht5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2016",
+      "short_code": "BkW1R3"
+    },
+    {
+      "id": "c51ac56c-5e1f-4139-ac0f-4fa6ae3cf628",
+      "name": "小洛城-cyclo-越式河粉專門 台北信義A11店",
+      "zip_code": "110",
+      "google_map_url": "https://maps.app.goo.gl/nxU4gTnD18o2EK8F7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "JsHMWr"
+    },
+    {
+      "id": "205644a8-fcfa-4d9a-9663-a610ca110248",
+      "name": "薄多義Bite 2 Eat 義式手工披薩 - 台北環球南港車站店",
+      "zip_code": "115",
+      "google_map_url": "https://maps.app.goo.gl/YdhPfU4jMmX5eZaaA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023/8",
+      "short_code": "AR1en8"
+    },
+    {
+      "id": "e73ca9cf-c5f7-4991-9e7f-c26b31a6141f",
+      "name": "禾鶴亭日式料理",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/1SxwkYXRXi3YmZ8n7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019/3",
+      "short_code": "vlLcWz"
     }
   ]
 }
