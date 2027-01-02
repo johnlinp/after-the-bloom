@@ -6708,6 +6708,141 @@
       "current_business_status": "permanently closed",
       "permanently_closed_on": "2019/3",
       "short_code": "vlLcWz"
+    },
+    {
+      "id": "9365e4ce-77bb-49e1-9d69-b67c102d5d29",
+      "name": "Perfume Dance 跳舞香水(板橋大遠百店)",
+      "zip_code": "220",
+      "google_map_url": "https://maps.app.goo.gl/t2gX8ni4izk7p4ms9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025/9",
+      "short_code": "aHaj7S"
+    },
+    {
+      "id": "064f6b3d-314c-41c0-a098-ef4bad886f00",
+      "name": "跳舞香水中山店",
+      "zip_code": "104",
+      "google_map_url": "https://maps.app.goo.gl/oevhuTnngSM62YXq5",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2019",
+      "short_code": "b2Kna7"
+    },
+    {
+      "id": "ab85df79-8414-40c2-9c87-4bdefd8b4f4c",
+      "name": "perfume Dance跳舞香水(板橋遠百中山店)",
+      "zip_code": "220",
+      "google_map_url": "https://maps.app.goo.gl/iN2y3TfuuQHSZ3aP9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "AKNwCv"
+    },
+    {
+      "id": "d71a3454-db47-4b68-8840-277b90ffc68c",
+      "name": "跳舞香水站前店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/wV4Vu8CosvxxHuvJA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "6pv0tb"
+    },
+    {
+      "id": "77ce3f92-0221-4d90-b087-b919aa101783",
+      "name": "跳舞香水",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/prKZCZZt92ZbFpGL8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2016",
+      "short_code": "dZjUtv"
+    },
+    {
+      "id": "14c69397-055a-40ce-98a2-0e0d6da96c9a",
+      "name": "跳舞香水(SOGO復興店)",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/zHSrNknH4HNxZUEr9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2016",
+      "short_code": "x5INnY"
+    },
+    {
+      "id": "e1b52641-2978-474b-8149-0f7beca94db5",
+      "name": "燒酒亭",
+      "zip_code": "802",
+      "google_map_url": "https://maps.app.goo.gl/ABTaMnBX5ZT5AbkF9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "DuRKB5"
+    },
+    {
+      "id": "f6b5607c-8644-48c6-b0a1-f782792052ba",
+      "name": "Drip Cafe 好滴 (忠孝店)",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/EbqtdZQbzhTydBnL8",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2020",
+      "short_code": "sL5S7T"
+    },
+    {
+      "id": "76a47965-d83a-472c-a92b-ae8acd346cd7",
+      "name": "滴咖啡新生站",
+      "zip_code": "106",
+      "google_map_url": "https://maps.app.goo.gl/CfJPU6UUr9BwW9UE9",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2022",
+      "short_code": "F49Coq"
+    },
+    {
+      "id": "a293c69b-cb76-4a39-9651-6a76ec0e5e54",
+      "name": "滴滴咖啡",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/nQG3NNbZ1VKZUQz3A",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2025",
+      "short_code": "G97KJq"
+    },
+    {
+      "id": "d7098b30-c2bb-4978-9e8e-5dc4b4c4136c",
+      "name": "好滴咖啡 站前店",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/n5zdXnwrBSBGADcU7",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "WSjMyT"
+    },
+    {
+      "id": "5e523b60-52c8-4371-bf05-01dde0b479d2",
+      "name": "LaDouceur品悅糖",
+      "zip_code": "116",
+      "google_map_url": "https://maps.app.goo.gl/FAE4mZE4MuNTJy4cA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2018",
+      "short_code": "NmWJsR"
+    },
+    {
+      "id": "cb6e9827-02db-4fbd-870c-ae44a63d66e3",
+      "name": "海邊的卡夫卡 Kafka by the Sea",
+      "zip_code": "100",
+      "google_map_url": "https://maps.app.goo.gl/T5RD7jQLxdN1CgRFA",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2023",
+      "short_code": "mnGmWd"
+    },
+    {
+      "id": "4cb4afa9-1938-40d8-be94-d3c541766a21",
+      "name": "幽靈煎餃─宇都宮餃子",
+      "zip_code": "806",
+      "google_map_url": "https://maps.app.goo.gl/j5v8MBqtaE7csD636",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2017",
+      "short_code": "lENUsk"
+    },
+    {
+      "id": "3b34f9a7-64f5-4299-8a50-f1dbdcecdf2c",
+      "name": "路上撿到一隻貓",
+      "zip_code": "106",
+      "yelp_url": "https://www.yelp.com/biz/dH80J_qqLnOICmlE4M0wLw",
+      "current_business_status": "permanently closed",
+      "permanently_closed_on": "2021",
+      "short_code": "4FBuZT"
     }
   ]
 }
